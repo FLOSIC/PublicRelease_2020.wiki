@@ -21,9 +21,9 @@ are calculated and fed into a gradient-based optimization scheme, along with the
 to update FOD positions. The optimization continues until the total energy and the FOD forces are converged.
 
 The following is a list of some SIC-related properties that are calculated using the FLOSIC code:
-• Total energy
-• SIC contribution to the energy
-• Orbital energies
-• Orbital contributions to the self-interaction correction: self-Coulomb, self-exchange, and self-correlation energies.
-• Analytical FOD forces (for FOD optimization using conjugate gradient or LBFGS optimizers)
-• Orbitals in .cube format
+*  Total energy
+* SIC contribution to the energy
+* Orbital energies
+* Orbital contributions to the self-interaction correction: self-Coulomb, self-exchange, and self-correlation energies.
+* Analytical FOD forces (for FOD optimization using conjugate gradient or LBFGS optimizers)
+* Orbitals in .cube format
