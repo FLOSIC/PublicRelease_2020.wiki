@@ -1,7 +1,7 @@
 # This is a level 1 header.
 
 This is a new page.  We are testing the wiki writing tools.
-
+## Background of the FLOSIC software
 The FLOSIC code is based on the UTEP version of NRLMOL, the Naval Research Laboratory Molecular Orbital
 Library.[1-4] NRLMOL is a massively parallel code for electronic structure calculations on molecules and clusters.
 It is based on the Kohn-Sham (KS) formulation of density functional theory (DFT) and solves KS equations by
