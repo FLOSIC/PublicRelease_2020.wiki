@@ -1,1 +1,1 @@
-FLOSIC Manual Oct 2021 
+## FLOSIC Manual Oct 2021  <img src="https://flosic.org/assets/images/floisc-logo-1-1006x484.jpg" width="49.17" height="23.61" />
